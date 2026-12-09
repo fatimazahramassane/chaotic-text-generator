@@ -1,0 +1,7 @@
+downloading en_ewt-ud-train.conllu
+downloading en_ewt-ud-test.conllu
+train: 12544 phrases, test: 2077 phrases, 17 tags UPOS
+HMM supervise + Viterbi : 88.0%  (tags vus a l'entrainement)
+
+Baum-Welch : 11991 phrases de <= 40 mots, texte seul, 25 iterations
+K=17  many-to-one 42.4% | one-to-one 36.8% | V-measure 0.288 | perplexite test 696 | 23.9s

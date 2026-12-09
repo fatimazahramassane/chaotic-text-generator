@@ -1,0 +1,49 @@
+train: 960 phrases | test: 240 phrases | tags de reference : 6
+vue non supervisee : le corpus est reduit au texte (data/corpus_text_only.csv)
+
+Baum-Welch K=6 : 18 iterations, log-vraisemblance train = -16,399.8 (5 graines : -17,656 .. -16,400)
+Baum-Welch K=12: 20 iterations, log-vraisemblance train = -12,952.9 (5 graines : -14,962 .. -12,953)
+
+Perplexite par mot sur le test (plus bas = mieux) :
+  HMM supervise (6 etats)                  8.486
+  HMM supervise role-split (12 etats)      5.147
+  Baum-Welch K=6                           7.652
+  Baum-Welch K=12                          5.058
+
+Tagging sur le test.  supervise : 100.0%  (les tags sont VUS a l'entrainement)
+   K  many-to-one  one-to-one  V-measure   (mapping etat->tag calcule sur le train)
+   4        78.5%       78.5%      0.821
+   6        79.5%       57.2%      0.743
+   8        91.4%       66.9%      0.836
+  10        86.2%       48.7%      0.719
+  12        97.1%       64.9%      0.791
+  14        98.6%       53.6%      0.769
+  16       100.0%       57.7%      0.786
+
+Robustesse : 10 entrainements Baum-Welch independants (1 graine chacun)
+  K=6  many-to-one : 81.2% +- 5.4%  (min 70.9%, max 91.0%)
+  K=12 many-to-one : 96.5% +- 2.3%  (min 92.2%, max 98.6%)
+
+Generation, 500 phrases par reglage.  valid-pattern | sujet-verbe plausible | nouvelles | distinct-2
+  T=0.5 sup         23.8%    17.0%    99.8%   0.149
+  T=0.5 sup_split  100.0%    69.8%    99.6%   0.107
+  T=0.5 bw6         10.0%     5.4%    99.8%   0.173
+  T=0.5 bw12        79.2%    87.4%    95.4%   0.114
+  T=0.5 ngram       63.6%    79.2%    90.6%   0.095
+  T=1.0 sup         16.2%    14.8%    99.8%   0.198
+  T=1.0 sup_split  100.0%    60.6%    99.4%   0.148
+  T=1.0 bw6         26.6%    21.6%    99.4%   0.192
+  T=1.0 bw12        67.8%    83.4%    95.8%   0.121
+  T=1.0 ngram       57.0%    76.0%    91.2%   0.105
+  T=1.5 sup         20.4%    15.6%    99.8%   0.213
+  T=1.5 sup_split  100.0%    56.2%    99.4%   0.161
+  T=1.5 bw6         20.8%    21.2%   100.0%   0.199
+  T=1.5 bw12        64.4%    86.0%    94.6%   0.123
+  T=1.5 ngram       48.2%    69.8%    93.2%   0.115
+  T=2.5 sup         15.4%    11.2%   100.0%   0.217
+  T=2.5 sup_split  100.0%    52.2%    99.8%   0.167
+  T=2.5 bw6         10.0%    26.4%    99.8%   0.291
+  T=2.5 bw12        40.6%    68.2%    99.4%   0.275
+  T=2.5 ngram       44.2%    68.6%    92.8%   0.112
+
+Ecrit : results/compare.json, results/compare.png, data/corpus_text_only.csv

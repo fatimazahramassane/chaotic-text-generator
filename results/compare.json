@@ -1,0 +1,449 @@
+{
+  "K_main": [
+    6,
+    12
+  ],
+  "perplexity_test": {
+    "HMM supervise (6 etats)": 8.486428545405754,
+    "HMM supervise role-split (12 etats)": 5.146560351069435,
+    "Baum-Welch K=6": 7.652226776736518,
+    "Baum-Welch K=12": 5.057795575405947
+  },
+  "tagging_sup": {
+    "HMM supervise (Viterbi)": {
+      "accuracy": 1.0
+    }
+  },
+  "tagging_bw_by_K": {
+    "4": {
+      "many_to_one": 0.7845410628019324,
+      "one_to_one": 0.7845410628019324,
+      "v_measure": 0.8205119249384367,
+      "perplexity": 8.694668793662832
+    },
+    "6": {
+      "many_to_one": 0.7951690821256039,
+      "one_to_one": 0.5719806763285025,
+      "v_measure": 0.7434086382478039,
+      "perplexity": 7.652226776736518
+    },
+    "8": {
+      "many_to_one": 0.9144927536231884,
+      "one_to_one": 0.6685990338164252,
+      "v_measure": 0.8364026140849751,
+      "perplexity": 6.0946855729055684
+    },
+    "10": {
+      "many_to_one": 0.8623188405797102,
+      "one_to_one": 0.48743961352657006,
+      "v_measure": 0.7194169139046543,
+      "perplexity": 6.234799166860201
+    },
+    "12": {
+      "many_to_one": 0.9710144927536232,
+      "one_to_one": 0.648792270531401,
+      "v_measure": 0.7914026346554417,
+      "perplexity": 5.788419080592124
+    },
+    "14": {
+      "many_to_one": 0.9859903381642512,
+      "one_to_one": 0.5362318840579711,
+      "v_measure": 0.7686515535887848,
+      "perplexity": 4.6780477721436915
+    },
+    "16": {
+      "many_to_one": 1.0,
+      "one_to_one": 0.5768115942028985,
+      "v_measure": 0.7864365066705984,
+      "perplexity": 4.690028399422837
+    }
+  },
+  "seeds": {
+    "6": {
+      "acc_mean": 0.8124154589371979,
+      "acc_std": 0.05413217548027135,
+      "acc_min": 0.7086956521739131,
+      "acc_max": 0.9101449275362319,
+      "ll_min": -18194.883382438362,
+      "ll_max": -16067.727698560913
+    },
+    "12": {
+      "acc_mean": 0.9650241545893719,
+      "acc_std": 0.023400998097131136,
+      "acc_min": 0.9217391304347826,
+      "acc_max": 0.9859903381642512,
+      "ll_min": -14727.702806115754,
+      "ll_max": -13243.200431045596
+    }
+  },
+  "generation": {
+    "sup": {
+      "0.5": {
+        "valid_tag_pattern": 0.238,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.17,
+        "distinct_2": 0.14919499105545617
+      },
+      "1.0": {
+        "valid_tag_pattern": 0.162,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.148,
+        "distinct_2": 0.1975071907957814
+      },
+      "1.5": {
+        "valid_tag_pattern": 0.204,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.156,
+        "distinct_2": 0.21340915893445075
+      },
+      "2.5": {
+        "valid_tag_pattern": 0.154,
+        "novel_sentences": 1.0,
+        "plausible_subject_verb": 0.112,
+        "distinct_2": 0.21686046511627907
+      }
+    },
+    "sup_split": {
+      "0.5": {
+        "valid_tag_pattern": 1.0,
+        "novel_sentences": 0.996,
+        "plausible_subject_verb": 0.698,
+        "distinct_2": 0.10654651470978002
+      },
+      "1.0": {
+        "valid_tag_pattern": 1.0,
+        "novel_sentences": 0.994,
+        "plausible_subject_verb": 0.606,
+        "distinct_2": 0.14769647696476965
+      },
+      "1.5": {
+        "valid_tag_pattern": 1.0,
+        "novel_sentences": 0.994,
+        "plausible_subject_verb": 0.562,
+        "distinct_2": 0.16098738932116985
+      },
+      "2.5": {
+        "valid_tag_pattern": 1.0,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.522,
+        "distinct_2": 0.16684636118598384
+      }
+    },
+    "bw6": {
+      "0.5": {
+        "valid_tag_pattern": 0.1,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.054,
+        "distinct_2": 0.1733514615907546
+      },
+      "1.0": {
+        "valid_tag_pattern": 0.266,
+        "novel_sentences": 0.994,
+        "plausible_subject_verb": 0.216,
+        "distinct_2": 0.19217634275069853
+      },
+      "1.5": {
+        "valid_tag_pattern": 0.208,
+        "novel_sentences": 1.0,
+        "plausible_subject_verb": 0.212,
+        "distinct_2": 0.1992818671454219
+      },
+      "2.5": {
+        "valid_tag_pattern": 0.1,
+        "novel_sentences": 0.998,
+        "plausible_subject_verb": 0.264,
+        "distinct_2": 0.2911297852474323
+      }
+    },
+    "bw12": {
+      "0.5": {
+        "valid_tag_pattern": 0.792,
+        "novel_sentences": 0.954,
+        "plausible_subject_verb": 0.874,
+        "distinct_2": 0.11396939107782482
+      },
+      "1.0": {
+        "valid_tag_pattern": 0.678,
+        "novel_sentences": 0.958,
+        "plausible_subject_verb": 0.834,
+        "distinct_2": 0.12092750220135016
+      },
+      "1.5": {
+        "valid_tag_pattern": 0.644,
+        "novel_sentences": 0.946,
+        "plausible_subject_verb": 0.86,
+        "distinct_2": 0.12323456106341733
+      },
+      "2.5": {
+        "valid_tag_pattern": 0.406,
+        "novel_sentences": 0.994,
+        "plausible_subject_verb": 0.682,
+        "distinct_2": 0.27513475509725804
+      }
+    },
+    "ngram": {
+      "0.5": {
+        "valid_tag_pattern": 0.636,
+        "novel_sentences": 0.906,
+        "plausible_subject_verb": 0.792,
+        "distinct_2": 0.09537827494848396
+      },
+      "1.0": {
+        "valid_tag_pattern": 0.57,
+        "novel_sentences": 0.912,
+        "plausible_subject_verb": 0.76,
+        "distinct_2": 0.1054945054945055
+      },
+      "1.5": {
+        "valid_tag_pattern": 0.482,
+        "novel_sentences": 0.932,
+        "plausible_subject_verb": 0.698,
+        "distinct_2": 0.11480601741884403
+      },
+      "2.5": {
+        "valid_tag_pattern": 0.442,
+        "novel_sentences": 0.928,
+        "plausible_subject_verb": 0.686,
+        "distinct_2": 0.11178861788617886
+      }
+    }
+  },
+  "bw12_states": [
+    {
+      "state": 0,
+      "tag_majoritaire": "NOUN",
+      "top_words": [
+        "doctors",
+        "children",
+        "teachers",
+        "boys",
+        "farmers",
+        "girls"
+      ],
+      "next_states": [
+        3,
+        8
+      ]
+    },
+    {
+      "state": 1,
+      "tag_majoritaire": "NOUN",
+      "top_words": [
+        "apples",
+        "bread",
+        "cheese",
+        "cakes",
+        "rice",
+        "soup"
+      ],
+      "next_states": [
+        9,
+        7
+      ]
+    },
+    {
+      "state": 2,
+      "tag_majoritaire": "NOUN",
+      "top_words": [
+        "mice",
+        "dogs",
+        "birds",
+        "foxes",
+        "cats",
+        "horses"
+      ],
+      "next_states": [
+        8,
+        10
+      ]
+    },
+    {
+      "state": 3,
+      "tag_majoritaire": "VERB",
+      "top_words": [
+        "watch",
+        "bring",
+        "buy",
+        "visit",
+        "clean",
+        "leave"
+      ],
+      "next_states": [
+        4,
+        11
+      ]
+    },
+    {
+      "state": 4,
+      "tag_majoritaire": "DET",
+      "top_words": [
+        "the",
+        "lazy",
+        "small",
+        "young",
+        "old",
+        "quiet"
+      ],
+      "next_states": [
+        5,
+        1
+      ]
+    },
+    {
+      "state": 5,
+      "tag_majoritaire": "NOUN",
+      "top_words": [
+        "school",
+        "kitchen",
+        "market",
+        "river",
+        "park",
+        "garden"
+      ],
+      "next_states": [
+        7,
+        9
+      ]
+    },
+    {
+      "state": 6,
+      "tag_majoritaire": "ADJ",
+      "top_words": [
+        "old",
+        "lazy",
+        "young",
+        "happy",
+        "quiet",
+        "brave"
+      ],
+      "next_states": [
+        0,
+        5
+      ]
+    },
+    {
+      "state": 7,
+      "tag_majoritaire": "PUNCT",
+      "top_words": [
+        ".",
+        "by",
+        "near",
+        "in",
+        "at",
+        "behind"
+      ],
+      "next_states": [
+        4,
+        11
+      ]
+    },
+    {
+      "state": 8,
+      "tag_majoritaire": "VERB",
+      "top_words": [
+        "eat",
+        "chase",
+        "follow",
+        "fear",
+        "in",
+        "at"
+      ],
+      "next_states": [
+        4,
+        11
+      ]
+    },
+    {
+      "state": 9,
+      "tag_majoritaire": "PREP",
+      "top_words": [
+        "by",
+        "in",
+        "at",
+        "near",
+        "behind",
+        "."
+      ],
+      "next_states": [
+        4,
+        11
+      ]
+    },
+    {
+      "state": 10,
+      "tag_majoritaire": "VERB",
+      "top_words": [
+        "sleep",
+        "play",
+        "run",
+        ".",
+        "birds",
+        "rice"
+      ],
+      "next_states": [
+        9,
+        4
+      ]
+    },
+    {
+      "state": 11,
+      "tag_majoritaire": "DET",
+      "top_words": [
+        "the",
+        ".",
+        "brave",
+        "happy",
+        "old",
+        "quiet"
+      ],
+      "next_states": [
+        0,
+        6
+      ]
+    }
+  ],
+  "bw_loglik_curves": {
+    "6": [
+      -36198.331879633406,
+      -25530.931341565563,
+      -24800.76403496335,
+      -23161.147892092602,
+      -20433.613667431815,
+      -18666.683478234067,
+      -17930.674786209926,
+      -17332.27713227512,
+      -16849.027757444495,
+      -16589.168021397367,
+      -16489.58754827919,
+      -16443.959467983,
+      -16421.59652383871,
+      -16410.718736480947,
+      -16405.347989378904,
+      -16402.51644754464,
+      -16400.866845261244,
+      -16399.804079050824
+    ],
+    "12": [
+      -34750.79074869293,
+      -25235.231429768995,
+      -24401.942548961757,
+      -22647.900825237248,
+      -19655.248863908266,
+      -17377.45955638633,
+      -16413.61516756771,
+      -15776.823039104429,
+      -15228.652578775702,
+      -14781.749379210447,
+      -14400.056953673582,
+      -14068.967443366282,
+      -13767.0342081438,
+      -13528.254227392374,
+      -13353.03450740933,
+      -13203.190728339663,
+      -13046.579170608715,
+      -12963.974077094532,
+      -12953.695543188605,
+      -12952.895028581053
+    ]
+  }
+}

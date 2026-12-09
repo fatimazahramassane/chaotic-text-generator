@@ -1,0 +1,1201 @@
+doc_id,sentence
+0,the quiet dogs eat the cakes in the kitchen .
+0,the cats sleep in the kitchen .
+0,the old children watch the birds at the kitchen .
+0,the girls cook the apples behind the school .
+0,the hungry foxes run by the garden .
+0,the cats eat the soup in the park .
+0,the farmers watch the mice in the old school .
+0,the cats run behind the school .
+0,the dogs fear the mice .
+0,the happy birds eat the cheese at the park .
+0,the mice eat the bread near the school .
+0,the old doctors leave the park .
+0,the children clean the happy market .
+0,the foxes eat the soup by the market .
+0,the cats chase the dogs .
+0,the young birds eat the young rice at the kitchen .
+0,the children find the key behind the school .
+0,the happy horses sleep behind the market .
+0,the children watch the mice by the market .
+0,the doctors bring the rice behind the garden .
+1,the farmers cook the hungry bread at the kitchen .
+1,the lazy doctors buy the key at the kitchen .
+1,the boys bring the coin behind the kitchen .
+1,the old girls clean the old kitchen .
+1,the small dogs chase the foxes .
+1,the foxes play at the market .
+1,the birds eat the cheese at the market .
+1,the young foxes run at the park .
+1,the mice sleep in the school .
+1,the boys buy the lazy ball at the river .
+1,the cats follow the birds .
+1,the small cats sleep near the river .
+1,the cats chase the horses .
+1,the teachers buy the cakes by the river .
+1,the old cats fear the cats .
+1,the small birds eat the rice near the hungry market .
+1,the mice sleep at the old kitchen .
+1,the hungry teachers watch the birds by the school .
+1,the foxes chase the dogs .
+1,the horses eat the bread in the kitchen .
+2,the old birds run near the garden .
+2,the dogs follow the mice .
+2,the children bring the quiet cakes in the market .
+2,the hungry children bring the quiet rice near the market .
+2,the foxes eat the apples in the young school .
+2,the happy mice run near the kitchen .
+2,the cats eat the happy rice in the kitchen .
+2,the happy girls watch the cats behind the market .
+2,the young birds eat the cheese near the market .
+2,the brave teachers leave the market .
+2,the hungry teachers eat the cheese near the river .
+2,the old boys eat the soup behind the garden .
+2,the young children bring the watch behind the school .
+2,the young foxes play behind the kitchen .
+2,the birds sleep behind the young garden .
+2,the doctors watch the mice near the garden .
+2,the birds eat the bread behind the park .
+2,the quiet doctors visit the young park .
+2,the birds eat the soup by the school .
+2,the brave teachers sell the cheese by the park .
+3,the foxes fear the birds .
+3,the old children buy the cheese near the old river .
+3,the girls watch the mice by the park .
+3,the boys visit the garden .
+3,the girls lose the coin by the kitchen .
+3,the cats follow the lazy mice .
+3,the doctors watch the horses by the kitchen .
+3,the doctors clean the park .
+3,the farmers buy the book by the market .
+3,the children buy the apples behind the garden .
+3,the young mice chase the cats .
+3,the doctors clean the market .
+3,the doctors find the key at the school .
+3,the teachers bring the rice by the river .
+3,the lazy cats follow the mice .
+3,the boys lose the key by the young kitchen .
+3,the girls watch the dogs at the school .
+3,the lazy farmers clean the river .
+3,the teachers buy the soup in the garden .
+3,the hungry children eat the cheese near the kitchen .
+4,the lazy mice chase the dogs .
+4,the farmers visit the park .
+4,the happy foxes eat the small apples by the river .
+4,the boys visit the park .
+4,the quiet mice fear the birds .
+4,the young children bring the brave watch at the garden .
+4,the children clean the river .
+4,the mice follow the birds .
+4,the teachers bring the ball in the river .
+4,the birds fear the foxes .
+4,the foxes sleep at the school .
+4,the quiet doctors eat the cheese in the river .
+4,the boys leave the park .
+4,the girls visit the river .
+4,the brave horses eat the apples at the kitchen .
+4,the teachers buy the cheese in the school .
+4,the mice sleep near the river .
+4,the doctors bring the bread near the school .
+4,the happy foxes chase the birds .
+4,the boys sell the small rice behind the river .
+5,the small farmers sell the hungry soup at the small market .
+5,the foxes chase the cats .
+5,the doctors watch the birds near the river .
+5,the farmers leave the school .
+5,the doctors watch the cats near the school .
+5,the old dogs eat the cheese in the park .
+5,the girls watch the mice behind the river .
+5,the foxes play by the market .
+5,the old children visit the market .
+5,the quiet birds play by the river .
+5,the foxes play at the kitchen .
+5,the girls watch the horses behind the garden .
+5,the small mice run by the happy river .
+5,the farmers watch the young mice at the river .
+5,the farmers eat the apples at the school .
+5,the birds eat the hungry apples behind the river .
+5,the girls lose the ball by the river .
+5,the cats eat the rice near the river .
+5,the cats eat the rice near the school .
+5,the young girls watch the cats at the park .
+6,the quiet doctors bring the lamp at the kitchen .
+6,the birds fear the dogs .
+6,the young farmers bring the book behind the kitchen .
+6,the dogs eat the soup behind the kitchen .
+6,the farmers visit the market .
+6,the teachers watch the lazy mice at the park .
+6,the boys lose the ball by the school .
+6,the lazy girls lose the happy lamp near the quiet school .
+6,the children watch the brave mice by the school .
+6,the horses eat the bread by the quiet market .
+6,the hungry mice eat the bread at the school .
+6,the small foxes run behind the market .
+6,the children watch the dogs near the young kitchen .
+6,the happy dogs eat the apples at the garden .
+6,the farmers buy the brave key behind the river .
+6,the quiet dogs eat the soup in the kitchen .
+6,the children buy the young apples in the park .
+6,the girls lose the book near the school .
+6,the birds follow the mice .
+6,the boys find the coin in the river .
+7,the mice sleep in the school .
+7,the dogs eat the brave rice by the market .
+7,the teachers buy the apples in the garden .
+7,the dogs fear the horses .
+7,the farmers find the watch behind the river .
+7,the children buy the cakes behind the old river .
+7,the birds run by the garden .
+7,the mice eat the soup in the small school .
+7,the old doctors visit the school .
+7,the mice eat the soup by the market .
+7,the teachers leave the school .
+7,the dogs run at the school .
+7,the foxes play behind the quiet market .
+7,the horses sleep near the kitchen .
+7,the brave dogs sleep by the kitchen .
+7,the dogs follow the birds .
+7,the happy dogs play behind the garden .
+7,the dogs eat the old rice behind the quiet garden .
+7,the birds chase the horses .
+7,the doctors leave the old kitchen .
+8,the mice play behind the garden .
+8,the horses run in the river .
+8,the foxes play near the quiet kitchen .
+8,the mice eat the rice by the kitchen .
+8,the children watch the old horses at the river .
+8,the teachers sell the apples at the school .
+8,the children sell the hungry bread at the brave market .
+8,the brave children watch the brave mice at the park .
+8,the birds run behind the old market .
+8,the cats eat the rice behind the quiet kitchen .
+8,the birds fear the mice .
+8,the quiet girls watch the quiet foxes behind the happy kitchen .
+8,the dogs eat the bread in the market .
+8,the farmers visit the park .
+8,the doctors bring the small cheese near the garden .
+8,the lazy mice eat the rice at the market .
+8,the farmers lose the lazy key behind the young kitchen .
+8,the quiet dogs sleep behind the garden .
+8,the horses sleep near the park .
+8,the mice follow the small horses .
+9,the cats run by the river .
+9,the foxes eat the small apples near the kitchen .
+9,the farmers visit the garden .
+9,the horses fear the quiet mice .
+9,the happy girls bring the rice by the school .
+9,the children cook the cheese behind the kitchen .
+9,the mice chase the lazy horses .
+9,the doctors lose the key by the park .
+9,the hungry teachers sell the apples by the hungry school .
+9,the girls clean the garden .
+9,the cats eat the rice at the kitchen .
+9,the girls lose the key near the river .
+9,the small teachers watch the brave mice in the market .
+9,the lazy horses play by the school .
+9,the teachers sell the cakes by the brave garden .
+9,the young farmers buy the cakes by the school .
+9,the dogs run behind the park .
+9,the birds eat the bread behind the park .
+9,the happy children find the lamp by the school .
+9,the old farmers sell the happy cheese in the garden .
+10,the children watch the cats behind the kitchen .
+10,the dogs chase the happy mice .
+10,the brave children leave the river .
+10,the lazy boys watch the foxes at the market .
+10,the doctors sell the apples at the river .
+10,the birds chase the cats .
+10,the foxes eat the bread by the school .
+10,the foxes run by the young garden .
+10,the foxes chase the horses .
+10,the teachers watch the foxes near the hungry park .
+10,the happy dogs eat the lazy cakes near the river .
+10,the girls visit the market .
+10,the doctors watch the cats behind the garden .
+10,the lazy cats sleep at the garden .
+10,the dogs eat the apples at the brave market .
+10,the children watch the birds behind the small river .
+10,the children lose the book in the garden .
+10,the hungry doctors buy the brave rice behind the market .
+10,the teachers lose the ball in the river .
+10,the small dogs sleep behind the kitchen .
+11,the doctors clean the park .
+11,the small mice follow the foxes .
+11,the children clean the river .
+11,the teachers sell the rice behind the park .
+11,the happy doctors clean the garden .
+11,the farmers sell the soup near the school .
+11,the brave doctors clean the garden .
+11,the horses run by the park .
+11,the dogs fear the horses .
+11,the old mice run behind the kitchen .
+11,the mice run behind the garden .
+11,the brave teachers watch the foxes near the garden .
+11,the young birds eat the quiet cakes at the kitchen .
+11,the teachers cook the hungry soup near the river .
+11,the foxes play behind the kitchen .
+11,the quiet boys watch the mice near the kitchen .
+11,the old dogs chase the cats .
+11,the farmers sell the rice near the garden .
+11,the lazy birds run at the garden .
+11,the mice chase the mice .
+12,the happy boys watch the cats in the school .
+12,the old foxes fear the cats .
+12,the quiet boys buy the bread by the kitchen .
+12,the brave doctors watch the small cats in the kitchen .
+12,the doctors sell the bread at the kitchen .
+12,the farmers sell the cakes at the garden .
+12,the lazy horses eat the cheese behind the school .
+12,the children bring the ball behind the garden .
+12,the hungry farmers sell the bread in the river .
+12,the boys buy the key behind the market .
+12,the teachers clean the river .
+12,the young birds run near the school .
+12,the lazy birds play at the garden .
+12,the happy farmers bring the book in the kitchen .
+12,the quiet girls watch the horses by the kitchen .
+12,the dogs eat the soup behind the school .
+12,the boys watch the young birds in the happy park .
+12,the doctors sell the happy apples by the river .
+12,the farmers watch the birds by the park .
+12,the small farmers watch the cats at the park .
+13,the girls lose the coin by the park .
+13,the dogs play by the river .
+13,the dogs chase the mice .
+13,the lazy foxes run near the market .
+13,the doctors clean the park .
+13,the happy birds eat the apples at the school .
+13,the birds follow the mice .
+13,the children bring the ball near the school .
+13,the foxes follow the mice .
+13,the horses eat the cakes behind the kitchen .
+13,the horses eat the cheese behind the hungry school .
+13,the children clean the kitchen .
+13,the children buy the old cheese in the kitchen .
+13,the cats chase the mice .
+13,the happy girls leave the market .
+13,the teachers clean the school .
+13,the small girls bring the cakes in the market .
+13,the boys visit the river .
+13,the children bring the watch behind the garden .
+13,the lazy boys bring the cheese in the park .
+14,the children visit the brave school .
+14,the boys watch the young horses by the river .
+14,the happy horses eat the cheese in the market .
+14,the farmers clean the kitchen .
+14,the brave mice sleep in the river .
+14,the quiet children eat the apples behind the market .
+14,the horses fear the foxes .
+14,the teachers leave the market .
+14,the hungry doctors lose the book in the garden .
+14,the birds sleep by the market .
+14,the teachers eat the cakes by the kitchen .
+14,the teachers visit the river .
+14,the lazy children watch the mice in the garden .
+14,the hungry cats eat the cakes in the garden .
+14,the horses sleep behind the market .
+14,the children lose the lamp at the river .
+14,the happy children clean the young kitchen .
+14,the dogs chase the foxes .
+14,the doctors clean the market .
+14,the dogs follow the hungry cats .
+15,the doctors find the watch in the river .
+15,the girls watch the cats at the kitchen .
+15,the cats chase the foxes .
+15,the mice fear the birds .
+15,the farmers buy the ball by the school .
+15,the happy children sell the bread behind the park .
+15,the farmers leave the market .
+15,the doctors sell the cheese behind the market .
+15,the girls lose the key by the old school .
+15,the hungry horses follow the old cats .
+15,the doctors bring the hungry cheese by the kitchen .
+15,the foxes follow the cats .
+15,the mice chase the horses .
+15,the mice chase the dogs .
+15,the quiet teachers watch the mice behind the school .
+15,the teachers watch the lazy foxes near the river .
+15,the dogs play near the young school .
+15,the old horses fear the horses .
+15,the children watch the horses at the park .
+15,the boys lose the small key in the garden .
+16,the girls lose the old watch near the lazy school .
+16,the mice play at the garden .
+16,the horses sleep in the school .
+16,the girls watch the mice at the market .
+16,the birds sleep near the kitchen .
+16,the farmers sell the young soup by the park .
+16,the hungry mice fear the cats .
+16,the doctors clean the small park .
+16,the young mice follow the cats .
+16,the boys watch the mice by the garden .
+16,the foxes play by the market .
+16,the old doctors buy the coin at the school .
+16,the birds follow the birds .
+16,the children cook the cakes in the school .
+16,the old cats run by the kitchen .
+16,the farmers visit the river .
+16,the young teachers visit the park .
+16,the quiet boys leave the quiet market .
+16,the children visit the school .
+16,the small farmers sell the apples in the happy river .
+17,the doctors clean the hungry school .
+17,the brave teachers watch the young horses in the kitchen .
+17,the dogs fear the dogs .
+17,the lazy boys eat the quiet soup behind the garden .
+17,the old children sell the cheese at the quiet garden .
+17,the young farmers clean the park .
+17,the brave doctors watch the dogs at the river .
+17,the lazy doctors cook the apples at the kitchen .
+17,the birds chase the birds .
+17,the horses play near the school .
+17,the teachers lose the quiet ball behind the park .
+17,the girls clean the river .
+17,the doctors watch the mice at the school .
+17,the birds eat the bread in the park .
+17,the mice eat the rice at the school .
+17,the girls find the key by the park .
+17,the brave teachers watch the mice by the market .
+17,the teachers eat the bread in the park .
+17,the brave horses chase the foxes .
+17,the lazy farmers visit the park .
+18,the brave mice sleep near the park .
+18,the birds chase the horses .
+18,the young children visit the young river .
+18,the dogs run by the garden .
+18,the quiet mice eat the bread by the happy school .
+18,the hungry farmers sell the cakes behind the kitchen .
+18,the farmers clean the kitchen .
+18,the mice follow the birds .
+18,the foxes sleep near the market .
+18,the doctors sell the cheese by the market .
+18,the children leave the market .
+18,the quiet boys watch the lazy birds in the garden .
+18,the young doctors leave the river .
+18,the mice eat the soup near the small market .
+18,the old doctors buy the lazy rice at the garden .
+18,the brave doctors watch the cats at the river .
+18,the mice sleep behind the garden .
+18,the hungry teachers visit the market .
+18,the birds fear the mice .
+18,the boys watch the dogs near the kitchen .
+19,the doctors bring the quiet apples by the kitchen .
+19,the dogs eat the soup in the park .
+19,the dogs chase the brave dogs .
+19,the teachers lose the quiet coin at the garden .
+19,the cats eat the cakes behind the school .
+19,the farmers leave the hungry park .
+19,the children clean the kitchen .
+19,the young boys clean the school .
+19,the boys bring the apples in the lazy garden .
+19,the dogs run at the young market .
+19,the mice eat the apples in the school .
+19,the mice sleep in the school .
+19,the dogs eat the bread in the lazy garden .
+19,the birds fear the cats .
+19,the hungry horses eat the soup in the garden .
+19,the cats eat the apples near the market .
+19,the dogs eat the small rice near the park .
+19,the dogs follow the horses .
+19,the hungry boys find the lamp behind the school .
+19,the quiet children find the key by the school .
+20,the girls bring the key by the river .
+20,the boys sell the cheese at the garden .
+20,the girls watch the foxes near the kitchen .
+20,the children visit the garden .
+20,the cats run near the small river .
+20,the young teachers watch the cats by the market .
+20,the hungry doctors cook the cheese by the kitchen .
+20,the mice eat the bread behind the park .
+20,the old girls lose the small book near the happy park .
+20,the brave birds play behind the market .
+20,the foxes eat the bread in the river .
+20,the farmers bring the soup at the garden .
+20,the boys clean the hungry kitchen .
+20,the dogs eat the bread in the garden .
+20,the brave horses chase the small birds .
+20,the children lose the ball at the school .
+20,the doctors buy the small cheese near the garden .
+20,the lazy farmers clean the kitchen .
+20,the old farmers leave the park .
+20,the brave doctors watch the dogs by the market .
+21,the young cats chase the mice .
+21,the girls bring the young coin behind the old river .
+21,the boys leave the garden .
+21,the birds follow the foxes .
+21,the girls leave the happy park .
+21,the doctors find the ball near the school .
+21,the children bring the book near the old market .
+21,the girls buy the lazy lamp behind the kitchen .
+21,the boys sell the apples in the quiet park .
+21,the dogs eat the apples near the old school .
+21,the children clean the market .
+21,the horses play by the river .
+21,the dogs sleep in the old market .
+21,the foxes fear the mice .
+21,the foxes sleep in the market .
+21,the dogs eat the brave bread in the garden .
+21,the horses fear the cats .
+21,the boys clean the market .
+21,the happy girls bring the cheese behind the kitchen .
+21,the quiet teachers visit the park .
+22,the children find the coin behind the river .
+22,the doctors buy the cheese in the market .
+22,the foxes sleep at the kitchen .
+22,the cats chase the foxes .
+22,the children watch the old birds at the market .
+22,the brave mice fear the birds .
+22,the foxes play by the old river .
+22,the lazy girls watch the old birds near the lazy garden .
+22,the boys cook the cheese behind the happy kitchen .
+22,the cats eat the apples in the park .
+22,the farmers clean the market .
+22,the mice eat the cakes behind the kitchen .
+22,the birds eat the cheese by the river .
+22,the farmers cook the small cakes by the kitchen .
+22,the brave birds sleep by the lazy market .
+22,the boys buy the cheese in the park .
+22,the foxes eat the apples near the garden .
+22,the hungry children eat the lazy cakes at the river .
+22,the farmers leave the river .
+22,the children buy the hungry watch behind the quiet garden .
+23,the young dogs play in the garden .
+23,the doctors sell the soup near the river .
+23,the brave dogs chase the birds .
+23,the birds eat the apples behind the garden .
+23,the teachers visit the small river .
+23,the lazy dogs sleep in the park .
+23,the teachers eat the soup at the park .
+23,the young boys buy the apples near the school .
+23,the boys clean the market .
+23,the girls find the key at the kitchen .
+23,the horses fear the birds .
+23,the horses eat the cheese at the river .
+23,the doctors buy the lazy ball near the market .
+23,the hungry mice follow the mice .
+23,the foxes follow the cats .
+23,the horses play behind the kitchen .
+23,the girls leave the kitchen .
+23,the teachers buy the hungry watch by the school .
+23,the farmers lose the coin at the river .
+23,the young dogs play by the river .
+24,the foxes play near the lazy school .
+24,the quiet farmers buy the cakes in the market .
+24,the lazy foxes follow the birds .
+24,the lazy dogs eat the soup at the school .
+24,the happy girls bring the lamp near the kitchen .
+24,the old boys watch the dogs in the school .
+24,the brave horses eat the cakes in the market .
+24,the teachers cook the soup by the school .
+24,the foxes fear the cats .
+24,the small boys bring the cheese near the park .
+24,the young birds chase the mice .
+24,the dogs play near the garden .
+24,the quiet mice fear the horses .
+24,the teachers clean the school .
+24,the birds eat the bread in the park .
+24,the doctors bring the watch at the quiet park .
+24,the farmers buy the old bread by the school .
+24,the small mice eat the apples behind the river .
+24,the doctors leave the market .
+24,the boys bring the soup behind the market .
+25,the doctors buy the lamp near the park .
+25,the boys bring the ball behind the school .
+25,the farmers clean the school .
+25,the teachers visit the kitchen .
+25,the girls watch the dogs by the young kitchen .
+25,the boys cook the apples at the river .
+25,the happy cats follow the dogs .
+25,the girls sell the cheese by the river .
+25,the girls buy the coin at the river .
+25,the old children clean the school .
+25,the boys find the coin near the school .
+25,the young doctors bring the bread in the school .
+25,the doctors leave the park .
+25,the lazy foxes chase the young cats .
+25,the happy dogs fear the happy cats .
+25,the girls sell the apples by the kitchen .
+25,the mice sleep in the river .
+25,the doctors clean the market .
+25,the mice chase the mice .
+25,the foxes play by the river .
+26,the doctors find the watch at the market .
+26,the old farmers lose the watch by the market .
+26,the foxes eat the bread in the kitchen .
+26,the cats eat the bread in the park .
+26,the foxes follow the cats .
+26,the small farmers bring the book at the garden .
+26,the girls find the coin near the river .
+26,the hungry farmers watch the dogs in the river .
+26,the children sell the cakes near the small market .
+26,the birds run by the market .
+26,the farmers watch the mice near the river .
+26,the horses sleep in the school .
+26,the mice play by the market .
+26,the birds eat the cakes by the old river .
+26,the children sell the small bread near the river .
+26,the boys find the book near the school .
+26,the birds play at the market .
+26,the birds run in the river .
+26,the lazy children eat the young bread by the garden .
+26,the doctors bring the key near the river .
+27,the girls cook the apples by the kitchen .
+27,the farmers leave the garden .
+27,the girls bring the coin behind the school .
+27,the happy horses eat the young bread behind the market .
+27,the horses sleep at the market .
+27,the young cats eat the cakes by the lazy river .
+27,the birds eat the lazy bread by the kitchen .
+27,the teachers leave the market .
+27,the mice eat the bread at the kitchen .
+27,the teachers sell the cakes near the school .
+27,the boys cook the cakes by the park .
+27,the children watch the birds near the kitchen .
+27,the brave mice eat the happy rice by the school .
+27,the brave birds eat the rice at the kitchen .
+27,the teachers eat the bread at the small market .
+27,the boys buy the cheese in the school .
+27,the cats follow the cats .
+27,the children watch the dogs by the kitchen .
+27,the children bring the watch at the park .
+27,the girls eat the cheese by the river .
+28,the brave doctors buy the ball behind the park .
+28,the happy mice play in the river .
+28,the boys cook the apples in the park .
+28,the brave birds chase the mice .
+28,the farmers watch the birds by the park .
+28,the boys bring the happy soup by the garden .
+28,the old children buy the apples near the kitchen .
+28,the doctors watch the mice in the brave river .
+28,the birds fear the cats .
+28,the horses eat the bread at the park .
+28,the brave doctors bring the bread behind the market .
+28,the girls cook the rice by the hungry market .
+28,the dogs eat the soup in the park .
+28,the mice eat the bread near the brave garden .
+28,the happy foxes play in the market .
+28,the teachers sell the bread at the kitchen .
+28,the birds sleep by the hungry school .
+28,the quiet doctors watch the lazy horses at the garden .
+28,the old boys leave the kitchen .
+28,the boys buy the cakes behind the garden .
+29,the boys watch the small birds by the kitchen .
+29,the brave dogs run by the happy market .
+29,the boys watch the small birds at the garden .
+29,the farmers eat the lazy apples behind the old garden .
+29,the boys buy the apples by the park .
+29,the brave farmers watch the dogs in the market .
+29,the horses eat the apples near the school .
+29,the farmers clean the garden .
+29,the cats follow the dogs .
+29,the hungry children watch the small birds in the kitchen .
+29,the boys visit the kitchen .
+29,the boys watch the dogs by the school .
+29,the birds chase the birds .
+29,the birds play near the market .
+29,the happy children leave the school .
+29,the lazy dogs sleep behind the garden .
+29,the brave horses eat the soup in the brave garden .
+29,the mice eat the cakes behind the kitchen .
+29,the horses follow the cats .
+29,the old doctors watch the foxes at the kitchen .
+30,the dogs run near the kitchen .
+30,the happy dogs eat the hungry cakes near the school .
+30,the lazy horses eat the cheese at the small market .
+30,the boys watch the cats by the happy school .
+30,the horses fear the mice .
+30,the mice play behind the market .
+30,the teachers clean the young kitchen .
+30,the dogs fear the foxes .
+30,the foxes follow the cats .
+30,the dogs chase the young dogs .
+30,the lazy doctors watch the birds by the garden .
+30,the doctors leave the park .
+30,the horses eat the bread by the river .
+30,the farmers find the book at the garden .
+30,the doctors sell the bread in the garden .
+30,the old children watch the horses behind the young park .
+30,the young doctors watch the foxes at the river .
+30,the teachers watch the lazy foxes behind the park .
+30,the children visit the river .
+30,the boys find the lamp behind the kitchen .
+31,the cats eat the small bread near the kitchen .
+31,the quiet boys clean the small park .
+31,the teachers leave the school .
+31,the cats eat the cheese at the market .
+31,the doctors bring the old key near the school .
+31,the dogs chase the horses .
+31,the teachers bring the bread in the kitchen .
+31,the doctors bring the apples near the market .
+31,the doctors visit the river .
+31,the hungry doctors watch the cats by the kitchen .
+31,the farmers lose the key at the school .
+31,the teachers find the book in the market .
+31,the foxes eat the apples by the park .
+31,the quiet girls lose the book in the market .
+31,the old doctors clean the old river .
+31,the old foxes eat the cheese near the school .
+31,the cats chase the mice .
+31,the doctors visit the school .
+31,the quiet teachers watch the quiet horses near the market .
+31,the horses run by the brave river .
+32,the boys lose the coin by the park .
+32,the old horses play in the kitchen .
+32,the quiet boys bring the key behind the river .
+32,the brave farmers clean the market .
+32,the old girls watch the dogs by the river .
+32,the happy horses chase the lazy dogs .
+32,the doctors bring the book behind the kitchen .
+32,the mice sleep in the school .
+32,the girls clean the school .
+32,the doctors buy the soup in the park .
+32,the happy farmers watch the mice by the park .
+32,the teachers leave the park .
+32,the mice follow the birds .
+32,the girls watch the brave dogs behind the school .
+32,the young foxes eat the apples by the river .
+32,the small boys leave the school .
+32,the cats eat the soup in the lazy kitchen .
+32,the young birds sleep in the market .
+32,the horses run near the school .
+32,the boys leave the garden .
+33,the foxes run at the kitchen .
+33,the boys bring the lazy cakes by the park .
+33,the foxes eat the cheese in the school .
+33,the quiet girls visit the market .
+33,the small children sell the soup behind the young school .
+33,the small doctors watch the horses by the market .
+33,the mice follow the dogs .
+33,the old doctors bring the cakes behind the park .
+33,the teachers watch the hungry dogs near the park .
+33,the farmers leave the market .
+33,the small doctors eat the hungry apples behind the lazy park .
+33,the happy cats run near the school .
+33,the farmers lose the watch behind the happy garden .
+33,the girls bring the cheese behind the garden .
+33,the mice sleep at the river .
+33,the cats chase the cats .
+33,the boys watch the mice behind the market .
+33,the mice eat the rice in the park .
+33,the small children cook the cheese at the market .
+33,the hungry teachers buy the small key at the market .
+34,the boys cook the cakes by the park .
+34,the happy mice play in the old school .
+34,the farmers watch the horses near the young school .
+34,the small horses eat the rice behind the river .
+34,the birds follow the horses .
+34,the doctors bring the happy soup behind the kitchen .
+34,the children bring the cheese in the school .
+34,the farmers find the key at the park .
+34,the boys leave the river .
+34,the hungry birds eat the bread near the garden .
+34,the old cats chase the horses .
+34,the birds eat the apples in the kitchen .
+34,the old mice eat the bread at the garden .
+34,the teachers buy the bread by the garden .
+34,the quiet cats eat the rice in the old kitchen .
+34,the old doctors leave the kitchen .
+34,the mice eat the brave cakes at the river .
+34,the happy birds run by the market .
+34,the teachers watch the foxes by the school .
+34,the children lose the book by the kitchen .
+35,the birds fear the horses .
+35,the girls leave the quiet kitchen .
+35,the foxes sleep behind the market .
+35,the quiet doctors buy the lazy book near the brave kitchen .
+35,the quiet cats fear the dogs .
+35,the brave horses eat the hungry rice behind the young garden .
+35,the brave farmers lose the watch near the kitchen .
+35,the mice run in the garden .
+35,the boys buy the cheese near the young river .
+35,the doctors find the book at the brave garden .
+35,the girls leave the garden .
+35,the children visit the river .
+35,the young children watch the birds by the kitchen .
+35,the quiet horses follow the birds .
+35,the young horses run behind the school .
+35,the farmers watch the brave birds at the river .
+35,the dogs sleep behind the park .
+35,the small boys buy the book in the garden .
+35,the girls buy the rice near the kitchen .
+35,the lazy doctors buy the coin in the park .
+36,the happy girls watch the mice by the river .
+36,the cats eat the apples behind the garden .
+36,the children sell the soup by the garden .
+36,the doctors bring the old rice at the park .
+36,the quiet foxes run at the garden .
+36,the farmers buy the rice behind the park .
+36,the girls bring the cheese near the river .
+36,the young birds eat the rice near the kitchen .
+36,the foxes fear the birds .
+36,the happy birds fear the dogs .
+36,the happy teachers buy the key near the kitchen .
+36,the girls watch the happy mice in the river .
+36,the quiet boys visit the happy garden .
+36,the doctors bring the key near the market .
+36,the hungry mice eat the cheese by the river .
+36,the dogs eat the soup at the old market .
+36,the cats run at the park .
+36,the cats chase the horses .
+36,the children bring the ball at the garden .
+36,the teachers watch the horses by the kitchen .
+37,the children watch the cats by the lazy garden .
+37,the horses fear the young birds .
+37,the girls buy the lamp behind the school .
+37,the quiet doctors visit the market .
+37,the teachers visit the garden .
+37,the mice fear the young foxes .
+37,the lazy doctors leave the river .
+37,the happy mice play in the lazy park .
+37,the young children bring the cheese at the garden .
+37,the brave doctors buy the happy ball in the school .
+37,the horses eat the cheese in the market .
+37,the foxes sleep at the river .
+37,the doctors watch the dogs near the river .
+37,the girls leave the market .
+37,the old girls watch the small mice behind the small park .
+37,the farmers watch the cats in the happy market .
+37,the happy horses eat the apples in the quiet school .
+37,the girls sell the bread behind the garden .
+37,the foxes eat the rice near the kitchen .
+37,the hungry horses play by the park .
+38,the farmers buy the rice behind the kitchen .
+38,the children watch the horses near the market .
+38,the old cats eat the lazy cakes in the market .
+38,the teachers lose the brave key near the old park .
+38,the hungry farmers buy the apples in the brave school .
+38,the doctors visit the market .
+38,the children sell the bread near the park .
+38,the doctors clean the river .
+38,the quiet birds eat the apples by the market .
+38,the farmers watch the happy foxes in the river .
+38,the dogs eat the soup near the school .
+38,the mice eat the young bread at the school .
+38,the farmers visit the market .
+38,the cats sleep in the garden .
+38,the doctors buy the lazy coin by the school .
+38,the cats fear the dogs .
+38,the horses follow the birds .
+38,the small mice play in the garden .
+38,the mice play behind the quiet park .
+38,the old foxes follow the horses .
+39,the happy dogs eat the bread by the garden .
+39,the birds follow the mice .
+39,the old boys find the book by the market .
+39,the mice sleep in the garden .
+39,the children leave the park .
+39,the teachers bring the ball by the lazy kitchen .
+39,the lazy cats follow the mice .
+39,the horses eat the cheese near the kitchen .
+39,the teachers cook the cakes behind the school .
+39,the girls clean the lazy river .
+39,the brave doctors buy the lamp in the park .
+39,the birds run at the market .
+39,the happy teachers watch the foxes near the kitchen .
+39,the teachers leave the kitchen .
+39,the hungry mice eat the rice at the lazy school .
+39,the lazy boys watch the horses in the park .
+39,the teachers bring the coin in the happy kitchen .
+39,the girls buy the lamp by the kitchen .
+39,the boys watch the foxes behind the park .
+39,the teachers buy the rice in the kitchen .
+40,the farmers visit the kitchen .
+40,the brave cats run in the park .
+40,the farmers watch the horses at the market .
+40,the happy dogs eat the apples at the park .
+40,the hungry mice chase the lazy mice .
+40,the boys visit the young river .
+40,the teachers buy the lamp by the river .
+40,the young doctors eat the cakes near the school .
+40,the doctors clean the small kitchen .
+40,the girls leave the park .
+40,the quiet horses play in the kitchen .
+40,the hungry mice play by the school .
+40,the brave doctors watch the horses at the river .
+40,the teachers watch the foxes behind the park .
+40,the children watch the foxes in the kitchen .
+40,the mice follow the birds .
+40,the hungry dogs play in the school .
+40,the quiet farmers buy the hungry rice near the park .
+40,the foxes chase the mice .
+40,the birds chase the cats .
+41,the dogs follow the horses .
+41,the children lose the ball near the school .
+41,the cats sleep near the river .
+41,the doctors cook the cakes at the market .
+41,the girls watch the horses at the kitchen .
+41,the cats eat the cakes behind the river .
+41,the farmers watch the foxes in the kitchen .
+41,the children leave the park .
+41,the doctors watch the mice near the garden .
+41,the hungry cats eat the rice in the school .
+41,the foxes chase the hungry cats .
+41,the boys watch the mice in the garden .
+41,the dogs run by the market .
+41,the foxes run at the garden .
+41,the foxes eat the cakes behind the garden .
+41,the teachers sell the bread behind the school .
+41,the horses chase the dogs .
+41,the dogs eat the soup near the garden .
+41,the girls visit the quiet river .
+41,the dogs play in the park .
+42,the brave teachers leave the lazy river .
+42,the children visit the garden .
+42,the teachers visit the school .
+42,the teachers eat the cakes in the school .
+42,the foxes play near the garden .
+42,the farmers leave the garden .
+42,the horses eat the lazy cakes near the old garden .
+42,the dogs eat the bread by the river .
+42,the teachers watch the cats in the school .
+42,the teachers find the coin by the park .
+42,the boys buy the watch near the garden .
+42,the doctors visit the park .
+42,the small foxes chase the dogs .
+42,the girls find the key near the old river .
+42,the children sell the cakes by the school .
+42,the boys find the book in the happy river .
+42,the birds chase the birds .
+42,the young dogs sleep at the small market .
+42,the birds run at the river .
+42,the happy mice eat the soup at the market .
+43,the doctors watch the lazy birds in the school .
+43,the doctors cook the hungry rice behind the kitchen .
+43,the old farmers watch the hungry dogs at the market .
+43,the cats eat the apples near the school .
+43,the teachers watch the small birds near the garden .
+43,the girls visit the kitchen .
+43,the old children watch the foxes near the school .
+43,the young dogs follow the cats .
+43,the girls clean the lazy market .
+43,the teachers leave the brave school .
+43,the small mice fear the happy cats .
+43,the teachers buy the ball behind the park .
+43,the doctors watch the dogs in the kitchen .
+43,the boys leave the river .
+43,the young children cook the soup by the kitchen .
+43,the cats follow the cats .
+43,the doctors visit the river .
+43,the children visit the market .
+43,the cats play at the market .
+43,the hungry girls sell the cheese at the park .
+44,the lazy teachers watch the mice at the school .
+44,the mice eat the hungry soup behind the school .
+44,the children leave the market .
+44,the doctors bring the watch by the park .
+44,the girls sell the rice in the market .
+44,the cats eat the cheese near the market .
+44,the lazy children watch the birds near the market .
+44,the farmers bring the apples in the brave river .
+44,the girls clean the park .
+44,the farmers lose the coin in the river .
+44,the happy foxes sleep in the garden .
+44,the happy dogs eat the cakes in the park .
+44,the teachers watch the horses in the garden .
+44,the dogs play behind the school .
+44,the foxes eat the cakes by the river .
+44,the happy farmers visit the market .
+44,the farmers visit the quiet river .
+44,the dogs fear the dogs .
+44,the mice fear the dogs .
+44,the brave birds chase the foxes .
+45,the small mice follow the dogs .
+45,the boys bring the bread at the market .
+45,the boys visit the kitchen .
+45,the quiet teachers watch the birds near the park .
+45,the hungry children clean the market .
+45,the foxes eat the old soup behind the small kitchen .
+45,the old foxes eat the hungry rice at the garden .
+45,the teachers watch the birds by the park .
+45,the children sell the apples in the school .
+45,the doctors eat the soup at the school .
+45,the horses fear the dogs .
+45,the girls buy the lamp by the garden .
+45,the girls watch the quiet horses near the park .
+45,the boys watch the young foxes by the school .
+45,the teachers lose the watch near the park .
+45,the girls bring the lamp near the quiet river .
+45,the foxes play at the school .
+45,the mice eat the apples by the garden .
+45,the small boys bring the coin near the garden .
+45,the children buy the quiet rice in the park .
+46,the birds chase the foxes .
+46,the farmers bring the coin behind the brave market .
+46,the quiet foxes run at the market .
+46,the old dogs play by the kitchen .
+46,the doctors find the watch in the garden .
+46,the brave boys clean the kitchen .
+46,the farmers watch the quiet cats in the park .
+46,the foxes chase the cats .
+46,the girls visit the lazy river .
+46,the small mice play by the hungry school .
+46,the small cats sleep by the market .
+46,the cats chase the quiet birds .
+46,the doctors bring the rice in the small kitchen .
+46,the foxes chase the birds .
+46,the cats sleep by the river .
+46,the boys sell the bread near the river .
+46,the old teachers visit the school .
+46,the birds sleep at the park .
+46,the girls eat the bread at the kitchen .
+46,the lazy dogs eat the apples at the garden .
+47,the children bring the lazy coin in the kitchen .
+47,the cats eat the young cakes by the park .
+47,the old foxes chase the horses .
+47,the young mice run behind the kitchen .
+47,the young farmers watch the birds at the kitchen .
+47,the lazy girls eat the soup near the market .
+47,the small cats run in the river .
+47,the boys watch the birds in the park .
+47,the teachers lose the coin at the school .
+47,the small girls watch the cats at the river .
+47,the girls visit the school .
+47,the young dogs eat the soup at the kitchen .
+47,the birds eat the rice at the market .
+47,the quiet teachers watch the horses by the school .
+47,the small boys buy the cakes by the brave river .
+47,the foxes run behind the old market .
+47,the birds chase the cats .
+47,the brave boys find the watch at the river .
+47,the teachers watch the mice at the school .
+47,the farmers leave the lazy garden .
+48,the foxes eat the cakes behind the school .
+48,the boys sell the bread by the school .
+48,the young dogs play in the kitchen .
+48,the foxes sleep by the river .
+48,the hungry children clean the school .
+48,the farmers visit the school .
+48,the children watch the dogs in the kitchen .
+48,the lazy boys lose the coin by the river .
+48,the girls watch the foxes at the happy park .
+48,the horses eat the bread near the school .
+48,the happy farmers buy the watch near the market .
+48,the teachers lose the lamp at the garden .
+48,the happy cats follow the foxes .
+48,the mice eat the cakes at the garden .
+48,the farmers bring the lamp behind the garden .
+48,the children visit the kitchen .
+48,the cats eat the rice by the garden .
+48,the foxes follow the mice .
+48,the children visit the market .
+48,the old foxes follow the birds .
+49,the foxes play in the river .
+49,the farmers visit the park .
+49,the girls bring the small cakes near the river .
+49,the children buy the cakes in the market .
+49,the girls lose the book behind the old school .
+49,the dogs follow the mice .
+49,the farmers visit the river .
+49,the farmers leave the garden .
+49,the quiet doctors find the key by the river .
+49,the small mice eat the cakes at the market .
+49,the mice run behind the garden .
+49,the happy birds fear the foxes .
+49,the children visit the park .
+49,the farmers watch the young foxes near the river .
+49,the boys find the key by the garden .
+49,the happy girls clean the kitchen .
+49,the brave boys bring the young soup at the old market .
+49,the farmers bring the lamp near the market .
+49,the quiet children watch the horses near the market .
+49,the quiet dogs play at the school .
+50,the teachers watch the lazy dogs behind the river .
+50,the young mice eat the rice behind the small garden .
+50,the teachers buy the cakes by the garden .
+50,the young foxes run behind the small kitchen .
+50,the lazy foxes follow the brave mice .
+50,the farmers watch the small dogs at the school .
+50,the horses eat the apples by the school .
+50,the happy farmers watch the horses near the park .
+50,the cats eat the small cheese near the quiet market .
+50,the cats eat the soup in the park .
+50,the teachers watch the happy cats behind the quiet market .
+50,the quiet doctors buy the watch by the market .
+50,the boys clean the school .
+50,the hungry horses run by the garden .
+50,the small girls lose the coin at the school .
+50,the farmers watch the mice by the school .
+50,the birds eat the small cakes behind the garden .
+50,the young cats eat the cheese near the river .
+50,the old dogs run at the park .
+50,the lazy horses fear the foxes .
+51,the foxes eat the apples by the river .
+51,the doctors leave the river .
+51,the boys lose the watch in the river .
+51,the happy horses eat the cakes by the lazy river .
+51,the horses run near the park .
+51,the doctors sell the bread by the small kitchen .
+51,the horses sleep at the kitchen .
+51,the quiet doctors find the watch in the river .
+51,the horses chase the quiet foxes .
+51,the children watch the foxes behind the market .
+51,the quiet mice chase the cats .
+51,the cats sleep at the river .
+51,the children lose the key behind the park .
+51,the foxes eat the happy bread near the small park .
+51,the dogs follow the mice .
+51,the mice fear the quiet horses .
+51,the cats chase the happy mice .
+51,the horses eat the soup by the school .
+51,the teachers watch the small cats at the river .
+51,the mice eat the apples in the river .
+52,the doctors watch the horses near the kitchen .
+52,the foxes play in the park .
+52,the girls clean the park .
+52,the teachers eat the old soup behind the kitchen .
+52,the mice follow the mice .
+52,the foxes eat the soup at the park .
+52,the horses eat the cheese by the park .
+52,the lazy dogs eat the happy rice at the young river .
+52,the small girls buy the apples near the kitchen .
+52,the foxes run in the garden .
+52,the quiet farmers watch the cats by the market .
+52,the doctors find the lamp at the garden .
+52,the birds sleep by the hungry market .
+52,the old foxes eat the quiet cakes at the river .
+52,the dogs eat the apples near the old river .
+52,the girls visit the river .
+52,the happy girls buy the soup behind the market .
+52,the birds follow the dogs .
+52,the teachers lose the key behind the river .
+52,the mice fear the cats .
+53,the happy teachers eat the bread near the garden .
+53,the mice eat the apples at the park .
+53,the foxes eat the apples behind the quiet kitchen .
+53,the children watch the mice near the kitchen .
+53,the teachers bring the coin at the school .
+53,the brave horses play near the kitchen .
+53,the quiet doctors buy the cheese in the quiet market .
+53,the children lose the watch in the school .
+53,the cats eat the hungry soup behind the garden .
+53,the old children leave the park .
+53,the birds eat the apples behind the park .
+53,the children watch the mice near the old school .
+53,the young teachers visit the young market .
+53,the hungry farmers leave the kitchen .
+53,the teachers watch the birds at the river .
+53,the horses eat the soup near the happy river .
+53,the mice eat the rice in the river .
+53,the happy doctors clean the garden .
+53,the girls watch the quiet cats by the school .
+53,the farmers buy the cheese near the river .
+54,the foxes run near the park .
+54,the brave girls visit the kitchen .
+54,the farmers sell the cakes by the happy kitchen .
+54,the horses eat the cheese behind the young river .
+54,the foxes fear the lazy mice .
+54,the boys eat the cakes behind the garden .
+54,the dogs eat the rice by the kitchen .
+54,the lazy doctors watch the cats by the garden .
+54,the boys bring the rice by the kitchen .
+54,the cats run at the garden .
+54,the teachers bring the hungry key near the market .
+54,the boys buy the cakes near the brave market .
+54,the foxes run in the river .
+54,the hungry girls cook the rice by the kitchen .
+54,the girls bring the lazy key at the small river .
+54,the small foxes eat the rice in the kitchen .
+54,the foxes eat the soup in the kitchen .
+54,the dogs follow the dogs .
+54,the young doctors lose the lazy key behind the market .
+54,the lazy foxes play behind the river .
+55,the boys bring the apples in the kitchen .
+55,the hungry teachers watch the dogs by the river .
+55,the foxes fear the mice .
+55,the children sell the cakes behind the river .
+55,the happy children watch the birds at the small park .
+55,the mice fear the horses .
+55,the hungry doctors watch the lazy mice in the river .
+55,the teachers buy the coin in the brave market .
+55,the small farmers leave the school .
+55,the quiet mice chase the horses .
+55,the lazy children bring the cheese at the quiet kitchen .
+55,the doctors watch the happy cats by the hungry market .
+55,the boys bring the apples near the garden .
+55,the birds eat the rice at the young park .
+55,the cats eat the apples at the river .
+55,the lazy teachers buy the bread near the young kitchen .
+55,the young boys clean the small park .
+55,the horses chase the dogs .
+55,the hungry mice fear the lazy horses .
+55,the brave farmers buy the old book in the kitchen .
+56,the hungry doctors lose the coin at the garden .
+56,the horses run in the garden .
+56,the farmers lose the small key in the river .
+56,the young boys leave the kitchen .
+56,the horses run by the school .
+56,the cats eat the apples by the garden .
+56,the cats play near the market .
+56,the foxes eat the cakes by the market .
+56,the cats chase the horses .
+56,the farmers watch the birds near the quiet kitchen .
+56,the small doctors bring the cheese in the kitchen .
+56,the brave boys buy the ball in the park .
+56,the teachers leave the kitchen .
+56,the doctors watch the foxes near the small river .
+56,the mice chase the horses .
+56,the lazy children watch the foxes at the market .
+56,the farmers find the small key in the lazy market .
+56,the foxes eat the small cheese near the market .
+56,the farmers bring the cheese in the school .
+56,the happy horses play in the market .
+57,the farmers buy the rice by the park .
+57,the happy dogs sleep by the school .
+57,the children cook the rice by the kitchen .
+57,the farmers cook the quiet cheese by the river .
+57,the horses fear the dogs .
+57,the children watch the foxes at the market .
+57,the doctors sell the soup at the river .
+57,the birds eat the cheese near the river .
+57,the old farmers lose the key near the school .
+57,the boys eat the rice behind the garden .
+57,the farmers clean the river .
+57,the teachers clean the garden .
+57,the foxes fear the hungry foxes .
+57,the doctors find the ball in the brave garden .
+57,the old children watch the foxes behind the kitchen .
+57,the mice fear the foxes .
+57,the foxes run at the kitchen .
+57,the teachers buy the ball near the market .
+57,the lazy children clean the garden .
+57,the teachers sell the soup by the happy kitchen .
+58,the small teachers bring the lamp at the river .
+58,the doctors bring the watch by the market .
+58,the foxes fear the birds .
+58,the teachers watch the dogs at the young market .
+58,the lazy children clean the hungry park .
+58,the lazy girls watch the hungry horses behind the school .
+58,the horses eat the small cheese behind the river .
+58,the hungry boys leave the park .
+58,the dogs sleep near the park .
+58,the birds eat the apples by the park .
+58,the dogs eat the happy soup in the kitchen .
+58,the brave doctors lose the key in the school .
+58,the horses eat the cakes behind the market .
+58,the young teachers clean the market .
+58,the horses eat the bread near the market .
+58,the doctors buy the bread near the river .
+58,the farmers find the key behind the market .
+58,the small teachers eat the lazy soup behind the market .
+58,the quiet girls leave the school .
+58,the horses eat the bread by the park .
+59,the quiet boys visit the kitchen .
+59,the hungry birds play at the park .
+59,the quiet boys lose the ball in the kitchen .
+59,the cats fear the mice .
+59,the cats eat the apples at the small garden .
+59,the boys buy the ball near the young garden .
+59,the old mice play in the garden .
+59,the children buy the watch at the school .
+59,the boys bring the rice at the garden .
+59,the brave foxes chase the brave cats .
+59,the old girls leave the park .
+59,the girls watch the horses behind the river .
+59,the birds sleep behind the kitchen .
+59,the children sell the cakes near the park .
+59,the farmers lose the small key by the kitchen .
+59,the birds eat the bread near the hungry school .
+59,the dogs fear the happy foxes .
+59,the happy teachers visit the market .
+59,the horses eat the apples near the park .
+59,the doctors lose the book in the park .
